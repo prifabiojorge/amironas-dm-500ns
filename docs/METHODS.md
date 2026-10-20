@@ -36,7 +36,7 @@ Occupancies are fractions unless explicitly labeled as percent.
 Historical versions are in `parameters/source_versions.json`; the plotting
 environment is separate. GROMACS production: 2024.3; DSSP/clustering: 2025.3.
 gmx_MMPBSA: 1.5.0.3, MMPBSA.py: 16.0; RDKit chemical analysis: 2024.09.6;
-RDKit molecular depiction: 2024.03.6; PyMOL: 3.1.0. The frozen trajectory
+RDKit molecular depiction: 2024.03.6; PyMOL: 3.1.0. The trajectory input
 inventory records the Python/MDAnalysis/NumPy/SciPy versions and binary hashes.
 
 - GROMACS: https://doi.org/10.1016/j.softx.2015.06.001

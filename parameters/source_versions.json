@@ -1,8 +1,4 @@
 {
-  "manuscript_version": "v15",
-  "supplement_version": "v14",
-  "manuscript_sha256": "227296681e83a1aecb335848f5deb4ae1a42c915bd64c185fe91607f9f09709f",
-  "supplement_sha256": "c96b979634b6b7d7ce9d7aabe9b885de483336593157196b4fbd2d77bc51375c",
   "historical_software": {
     "gromacs_production": "2024.3",
     "gromacs_dssp_cluster": "2025.3",
@@ -11,6 +7,5 @@
     "RDKit_analysis": "2024.09.6",
     "RDKit_depiction": "2024.03.6",
     "MDAnalysis": "2.7.0"
-  },
-  "publication_state": "Prepared locally; no GitHub remote or Zenodo DOI assigned; manuscript excluded"
+  }
 }

@@ -8,8 +8,24 @@
     "sha256": "391b0e2e0b8c4fff58eb08da7495f7cfb2a1e5f84f638702a62642ba24393523"
   },
   "CITATION.cff": {
-    "bytes": 518,
-    "sha256": "de6c2d031ad0b09022c7f6aac638016356b5875a521613983e334c4d0f3fdf8d"
+    "bytes": 553,
+    "sha256": "ff3884cd3e33b4c012920737a62ed3de9428de649b14267790b2cd7a507c3dbd"
+  },
+  "DATA_LICENSE.md": {
+    "bytes": 516,
+    "sha256": "8c56ab3917d70356bf52d06d7d3997be8b75c0c66ae81819b7686c4738bf44db"
+  },
+  "LICENSE": {
+    "bytes": 1077,
+    "sha256": "f5eee63fb76b6585d82d7c3e7e7c5136331316c3256e72cb6bdf587f234d20de"
+  },
+  "README.md": {
+    "bytes": 2272,
+    "sha256": "3860608a670164f7a132ace65ddbc92ea8f770c96590fcb3cf43104ea4fdfdb7"
+  },
+  "THIRD_PARTY_NOTICES.md": {
+    "bytes": 1295,
+    "sha256": "b34562ac7bab9619bc81e1e37015e44899a48e72e8c5ca7bdc89d3c6ce9fe2fc"
   },
   "data/artwork_inputs.json": {
     "bytes": 105412,
@@ -91,6 +107,10 @@
     "bytes": 223179,
     "sha256": "ee9a091394972cf02291c792feef3f191a4825f1f37065ca0e1d4116fe8ba7d4"
   },
+  "data/explanatory/SUMMARY.json": {
+    "bytes": 95816,
+    "sha256": "b2bfe59cb9434703002404392fb04f0e3fbb5b118b89bfa84bcea74dc2b03d51"
+  },
   "data/explanatory/contact_figure_selection.csv": {
     "bytes": 1305,
     "sha256": "d31e7e854a777e628775e59c26007572324e3877e8f881056b1dc769b8f20036"
@@ -167,10 +187,6 @@
     "bytes": 796,
     "sha256": "c04839f571acc3387a29cdc435352270f784144cdb064ee3986429dc686a2592"
   },
-  "data/explanatory/SUMMARY.json": {
-    "bytes": 95816,
-    "sha256": "b2bfe59cb9434703002404392fb04f0e3fbb5b118b89bfa84bcea74dc2b03d51"
-  },
   "data/molecules.json": {
     "bytes": 3319,
     "sha256": "0f2a99c44504fab1d8fb3c6c1eccb7657c9acb840cb89f531a7791ec776fdb3a"
@@ -191,13 +207,13 @@
     "bytes": 209,
     "sha256": "8cd245b0f161f46a6042c8f2a7537783833bbe435096985d144aea00d20d2345"
   },
-  "data/visualization/pocket/pocket_motion.png": {
-    "bytes": 568397,
-    "sha256": "a39dae97366fbe3a655a9422c715af51e1db3b3193be0d73a3c6273b67292cbc"
-  },
   "data/visualization/pocket/POCKET_RENDER.json": {
     "bytes": 1548,
     "sha256": "e228ec86c1b75801c60d3cdb475ca3a0581773d4dde783c643aec1fb26139bd9"
+  },
+  "data/visualization/pocket/pocket_motion.png": {
+    "bytes": 568397,
+    "sha256": "a39dae97366fbe3a655a9422c715af51e1db3b3193be0d73a3c6273b67292cbc"
   },
   "data/visualization/site/1-alfa-amirina_500ns.pdb": {
     "bytes": 3048,
@@ -238,6 +254,10 @@
   "data/visualization/site/COORDINATES.json": {
     "bytes": 155188,
     "sha256": "9be2eb3bcd507f42928e45ad629fb433584a2211ca4bf1cf55285ea521f44f9e"
+  },
+  "data/visualization/site/RENDER.json": {
+    "bytes": 1591,
+    "sha256": "b4424675876b3f431d44608a9e44dd2b0b7cedd455b5219e47d34518001d3ab3"
   },
   "data/visualization/site/panel_A_overview.png": {
     "bytes": 645344,
@@ -283,25 +303,17 @@
     "bytes": 433714,
     "sha256": "5a9b36c0110d119283ddd0c6dd4ebf9027d12887d2fae1e1d9b4c7434f2f9755"
   },
-  "data/visualization/site/RENDER.json": {
-    "bytes": 1591,
-    "sha256": "b4424675876b3f431d44608a9e44dd2b0b7cedd455b5219e47d34518001d3ab3"
-  },
   "data/visualization/structures.svg": {
     "bytes": 296798,
     "sha256": "f77803bb56b527e5fcc1d2e971f7e99149f758dc03f02fe1729ee03beef8d2ad"
   },
-  "DATA_LICENSE.md": {
-    "bytes": 702,
-    "sha256": "45d7f76fd5ff1a9457b9fe45db780b55a08278a1d001cdf886fa647d55efbda4"
-  },
   "docs/METHODS.md": {
-    "bytes": 2957,
-    "sha256": "ee203b8b29e93220e1536182fa81bea35289f03e048417e35e91850b1fd66a8a"
+    "bytes": 2956,
+    "sha256": "b418d8fd39ef8482d4cc05978c8a3b2d8eb7da9e51a3f4739d2e4a1922006f3c"
   },
   "docs/REPRODUCIBILITY.md": {
-    "bytes": 3328,
-    "sha256": "1c43ec1a1d1577f60c57abfdbbf3095c598b60dba13e31f2402dfa920c805d05"
+    "bytes": 3112,
+    "sha256": "824e601ae274794d2d2782e7be53b33f29b85a146283bf3d3ba3cad045c05705"
   },
   "environment.yml": {
     "bytes": 136,
@@ -547,10 +559,6 @@
     "bytes": 1768229,
     "sha256": "e82afe5cdfcb07e1f18ab02f2dd75c2934a0ee88c3e34ace88ce23ad2669ec73"
   },
-  "LICENSE": {
-    "bytes": 1077,
-    "sha256": "f5eee63fb76b6585d82d7c3e7e7c5136331316c3256e72cb6bdf587f234d20de"
-  },
   "parameters/decomposition/1-alfa-amirina.in": {
     "bytes": 256,
     "sha256": "0128ec3fec31368a19d0759ba04cf948e5e36ed6b1737ea625c1d10df956c554"
@@ -604,20 +612,16 @@
     "sha256": "a27b3a216d46ca80540b9541879db116e92cba38e081d14c2346e602e951ced1"
   },
   "parameters/reported_protocol.md": {
-    "bytes": 942,
-    "sha256": "4b7cec06a001ff3a225dfffcc52ce589c6448459269f46a2593db1ad97a72694"
+    "bytes": 878,
+    "sha256": "a9413c5a86df77ce6b328bf76e45ba01e030d8020a8979bdd09ef4dfb6807f2b"
   },
   "parameters/source_versions.json": {
-    "bytes": 609,
-    "sha256": "2f9b4229469e7faea195699a742cd84f2ceb4082a967e0a1d12d2595ca00ceb8"
+    "bytes": 260,
+    "sha256": "65a404e63f2b9b6959062647405927d372e3cd80d66276113725ac695f63648d"
   },
   "parameters/verified_methods.csv": {
     "bytes": 813,
     "sha256": "1cffb04a79107e72ba578e9dfb1588417e07df9c8a4f3959148c04d01b2618a3"
-  },
-  "README.md": {
-    "bytes": 4007,
-    "sha256": "50f83c95a9a8397893ba0a26ead461e59f2949684b34796fdae412154086f35c"
   },
   "scripts/artwork.py": {
     "bytes": 5599,
@@ -682,9 +686,5 @@
   "source/trajectory_analysis.py": {
     "bytes": 20693,
     "sha256": "7ceb704e00ee605b4d099636b075c60353f19ae169f56e1f03f8162fa7dd563c"
-  },
-  "THIRD_PARTY_NOTICES.md": {
-    "bytes": 1361,
-    "sha256": "dfe3f7b965a13cfb9bab1edcbb936ec3ddfcf53f4c925fc82bf4989b4d2915da"
   }
 }

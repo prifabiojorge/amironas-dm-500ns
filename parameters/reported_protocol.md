@@ -19,4 +19,4 @@
 | Endpoint sampling interval | 5 ns |
 | Endpoint temperature setting | 298.15 K |
 
-Historical settings reported in the SI; not a newly recovered production input. Historical solver mdin files were unavailable. The decomposition inputs in this directory are the new, preserved inputs, not reconstructions of missing historical inputs.
+Simulation settings reported for the study. Original endpoint solver .mdin files are unavailable; the inputs used for per-residue decomposition are provided separately in decomposition/.
