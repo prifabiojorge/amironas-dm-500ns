@@ -1,0 +1,8 @@
+name: dinamica-ii-r22
+channels:
+  - conda-forge
+dependencies:
+  - python=3.9.23
+  - numpy=1.26.4
+  - matplotlib=3.9.4
+  - pillow=11.3.0

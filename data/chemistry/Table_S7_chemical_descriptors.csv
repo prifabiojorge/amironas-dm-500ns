@@ -1,0 +1,10 @@
+system,ligand,molecular_formula,molecular_weight,clogp,tpsa_A2,hbd,hba,rotatable_bonds,rings,aliphatic_rings,fraction_csp3,qed,formal_charge,heavy_atoms,stereocenters_assigned
+1-alfa-amirina,α-Amyrin,C30H50O,426.729,8.025,20.23,1,1,0,5,5,0.9333,0.3887,0,31,10
+2-beta_amirona,β-Amyrone,C30H48O,424.713,8.377,17.07,0,1,0,5,5,0.9,0.3568,0,31,7
+3-beta-amirina,β-Amyrin,C30H50O,426.729,8.169,20.23,1,1,0,5,5,0.9333,0.3872,0,31,8
+4-lupeol,Lupeol,C30H50O,426.729,8.025,20.23,1,1,1,5,5,0.9333,0.4207,0,31,10
+5-6epicyclo-6ncf,EPIC,C30H48O,424.713,8.233,17.07,0,1,5,5,5,0.9,0.4061,0,31,10
+6-af7-6ncf,AKBA (AF7),C32H48O5,512.731,6.839,80.67,1,4,2,5,5,0.8438,0.4098,0,37,11
+7-alpha-amirona-6ncf,α-Amyrone,C30H48O,424.713,8.233,17.07,0,1,0,5,5,0.9,0.3578,0,31,9
+8-101663382-6ncf,CID 101663382,C30H46O,422.697,8.297,17.07,0,1,0,5,5,0.8333,0.3835,0,31,6
+9-101685610-6ncf,CID 101685610,C30H48O,424.713,8.377,17.07,0,1,0,5,5,0.9,0.3568,0,31,7

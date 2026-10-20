@@ -1,0 +1,9 @@
+{
+  "local_output": "data/visualization/pocket",
+  "outputs": {
+    "pocket_motion.png": {
+      "bytes": 568397,
+      "sha256": "a39dae97366fbe3a655a9422c715af51e1db3b3193be0d73a3c6273b67292cbc"
+    }
+  }
+}

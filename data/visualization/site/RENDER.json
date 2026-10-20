@@ -1,0 +1,73 @@
+{
+  "status": "PASS_PYMOL_RAY_RENDER",
+  "software": {
+    "pymol": [
+      "3.1.0",
+      3.0,
+      3000000,
+      1746128511,
+      "1d401a73dde254f5baba1f4944dc5b6c86667db8",
+      0
+    ]
+  },
+  "colors": [
+    "#0072B2",
+    "#D55E00",
+    "#009E73",
+    "#CC79A7",
+    "#785EF0",
+    "#E69F00",
+    "#A45159",
+    "#168AAD",
+    "#5D737E"
+  ],
+  "views": {
+    "overview": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      -321.07073974609375,
+      -0.031406402587890625,
+      0.2065601348876953,
+      0.10557174682617188,
+      253.13461303710938,
+      389.0068664550781,
+      20.0
+    ],
+    "pocket": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      -98.43546295166016,
+      -0.7405929565429688,
+      -0.6185970306396484,
+      35.946739196777344,
+      77.60726928710938,
+      119.26365661621094,
+      20.0
+    ]
+  },
+  "source_sha256": "9f26c1c2f4ccad43571364872669bfda10015c5aa56b05e9e99b07e516429627",
+  "sampling": "51 frames, 0-500 ns inclusive, every 10 ns; endpoint pose at 500 ns",
+  "same_pocket_camera": true,
+  "ligand_bonds_checked": true,
+  "atom_identity_check": "Original PDB serial IDs and coordinates, independent of internal PyMOL ordering",
+  "protein_cartoon": "PyMOL geometry-based secondary-structure depiction; not a new DSSP analysis",
+  "representation": "Reference protein and pocket; individually CA-aligned ligands at 500 ns; sampled COM paths; no simultaneous nine-ligand binding"
+}

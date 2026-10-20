@@ -1,0 +1,13 @@
+build/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+.env
+*.pem
+*.key
+*.xtc
+*.trr
+*.tpr
+*.cpt
+*.pkl

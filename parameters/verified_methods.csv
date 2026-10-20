@@ -1,0 +1,10 @@
+system,tpr_dt_ps,tpr_nsteps,tpr_tcoupl,tpr_pcoupl,tpr_ref_t,endpoint_temperature_K,endpoint_frames
+1-alfa-amirina,0.002,250000000,V-rescale,C-rescale,310         310,298.15,101
+2-beta_amirona,0.002,250000000,V-rescale,C-rescale,310         310,298.15,101
+3-beta-amirina,0.002,250000000,V-rescale,C-rescale,310         310,298.15,101
+4-lupeol,0.002,250000000,V-rescale,C-rescale,310         310,298.15,101
+5-6epicyclo-6ncf,0.002,250000000,V-rescale,C-rescale,310         310,298.15,101
+6-af7-6ncf,0.002,250000000,V-rescale,C-rescale,310         310,298.15,101
+7-alpha-amirona-6ncf,0.002,250000000,V-rescale,C-rescale,310         310,298.15,101
+8-101663382-6ncf,0.002,250000000,V-rescale,C-rescale,310         310,298.15,101
+9-101685610-6ncf,0.002,250000000,V-rescale,C-rescale,310         310,298.15,101

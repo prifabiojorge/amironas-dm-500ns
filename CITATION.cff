@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Cite the exact version/commit of this research data and code package. No DOI is assigned yet."
+type: dataset
+title: "Nine triterpenoids at a modeled 5-lipoxygenase pocket: 500 ns derived data and reproducible figures"
+version: "r22-1.0.0"
+date-released: "2026-10-20"
+authors:
+  - family-names: Ferreira
+    given-names: "Fábio J. N."
+  - family-names: Machado
+    given-names: "Tallita Marques"
+  - family-names: Guilhon-Simplicio
+    given-names: Fernanda
+license:
+  - MIT
+  - CC-BY-4.0

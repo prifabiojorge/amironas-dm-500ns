@@ -1,0 +1,66 @@
+{
+  "status": "PASS_ARCHIVED_COORDINATE_POCKET_RENDER",
+  "job": "1875093",
+  "pymol": [
+    "3.1.0",
+    3.0,
+    3000000,
+    1746128511,
+    "1d401a73dde254f5baba1f4944dc5b6c86667db8",
+    0
+  ],
+  "coordinate_sha256": "9f26c1c2f4ccad43571364872669bfda10015c5aa56b05e9e99b07e516429627",
+  "selected": [
+    {
+      "system": "1-alfa-amirina",
+      "id": 1,
+      "atoms": 31,
+      "displayed_pose_atom_ids_and_bonds": "PASS",
+      "COM_samples": 6,
+      "initial_pose_displayed": false
+    },
+    {
+      "system": "4-lupeol",
+      "id": 4,
+      "atoms": 31,
+      "displayed_pose_atom_ids_and_bonds": "PASS",
+      "COM_samples": 6,
+      "initial_pose_displayed": true
+    },
+    {
+      "system": "6-af7-6ncf",
+      "id": 6,
+      "atoms": 37,
+      "displayed_pose_atom_ids_and_bonds": "PASS",
+      "COM_samples": 6,
+      "initial_pose_displayed": false
+    }
+  ],
+  "view": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    -98.43546295166016,
+    -0.7405929565429688,
+    -0.6185970306396484,
+    35.946739196777344,
+    77.60726928710938,
+    119.26365661621094,
+    20.0
+  ],
+  "sampling": "Archived 500 ns poses for 1/4/6; additional 0 ns lupeol pose; six COM samples every 100 ns",
+  "initial_poses": "Lupeol only: thin pale sticks",
+  "final_poses": "1/4/6: thick saturated sticks",
+  "context": "Common initial AF7 protein and pocket, not each trajectory side-chain conformation",
+  "molecular_coordinates_changed": false,
+  "new_MD": false,
+  "new_endpoints": false
+}

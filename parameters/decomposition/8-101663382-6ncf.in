@@ -1,0 +1,14 @@
+&general
+sys_name="8-101663382-6ncf_500ns_decomp",
+startframe=1, endframe=5001, interval=50,
+verbose=2, keep_files=2,
+/
+&gb
+igb=5, saltcon=0.150,
+/
+&pb
+istrng=0.150, fillratio=4.0,
+/
+&decomp
+idecomp=2, dec_verbose=0, print_res="within 1000", csv_format=1,
+/

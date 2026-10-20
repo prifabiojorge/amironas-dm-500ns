@@ -1,0 +1,74 @@
+[
+  {
+    "label": "Figure 1",
+    "artifact": "Figure_1_energies"
+  },
+  {
+    "label": "Figure 2",
+    "artifact": "Figure_2_structure"
+  },
+  {
+    "label": "Figure 3",
+    "artifact": "Figure_3_clusters"
+  },
+  {
+    "label": "Figure 4",
+    "artifact": "Figure_4_joint_PCA"
+  },
+  {
+    "label": "Figure 5",
+    "artifact": "Figure_5_chemical_space"
+  },
+  {
+    "label": "Figure 6",
+    "artifact": "Figure_6_contacts"
+  },
+  {
+    "label": "Figure 7",
+    "artifact": "Figure_7_geometry_hbonds"
+  },
+  {
+    "label": "Figure 8",
+    "artifact": "Figure_8_energy_balance"
+  },
+  {
+    "label": "Figure 9",
+    "artifact": "Figure_9_protein_site"
+  },
+  {
+    "label": "Figure 10",
+    "artifact": "Figure_10_structural_profiles"
+  },
+  {
+    "label": "Figure 11",
+    "artifact": "Figure_11_residue_decomposition"
+  },
+  {
+    "label": "Figure S1",
+    "artifact": "Figure_S1_blocks"
+  },
+  {
+    "label": "Figure S2",
+    "artifact": "Figure_S2_ligands_2D"
+  },
+  {
+    "label": "Figure S3",
+    "artifact": "Figure_S3_RMSF"
+  },
+  {
+    "label": "Figure S4",
+    "artifact": "Figure_S4_Rg"
+  },
+  {
+    "label": "Figure S5",
+    "artifact": "Figure_S5_SASA"
+  },
+  {
+    "label": "Figure S6",
+    "artifact": "Figure_S6_energy_components"
+  },
+  {
+    "label": "Graphical abstract",
+    "artifact": "Graphical_Abstract_v3"
+  }
+]

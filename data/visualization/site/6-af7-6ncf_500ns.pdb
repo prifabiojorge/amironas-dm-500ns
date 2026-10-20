@@ -1,0 +1,79 @@
+HETATM    1    C LIG B   1      -3.311  -2.783  32.480  1.00  0.00           C
+HETATM    2   C1 LIG B   1       0.868  -0.564  35.069  1.00  0.00           C
+HETATM    3   C2 LIG B   1      -3.871  -2.045  33.762  1.00  0.00           C
+HETATM    4   C3 LIG B   1      -4.483  -3.206  31.451  1.00  0.00           C
+HETATM    5   C4 LIG B   1       0.568  -1.776  32.926  1.00  0.00           C
+HETATM    6   C5 LIG B   1      -1.775   0.307  34.139  1.00  0.00           C
+HETATM    7   C6 LIG B   1       2.933  -0.893  36.692  1.00  0.00           C
+HETATM    8   C7 LIG B   1      -0.049  -2.838  35.941  1.00  0.00           C
+HETATM    9   C8 LIG B   1       1.942   1.664  38.248  1.00  0.00           C
+HETATM   10   C9 LIG B   1      -1.503  -1.209  34.437  1.00  0.00           C
+HETATM   11  C10 LIG B   1      -0.458  -1.313  35.637  1.00  0.00           C
+HETATM   12  C11 LIG B   1      -1.934  -2.173  31.850  1.00  0.00           C
+HETATM   13  C12 LIG B   1      -0.974  -2.083  33.188  1.00  0.00           C
+HETATM   14  C13 LIG B   1      -2.820  -1.871  34.867  1.00  0.00           C
+HETATM   15  C14 LIG B   1       1.058   0.956  37.182  1.00  0.00           C
+HETATM   16  C15 LIG B   1      -0.998  -0.759  37.012  1.00  0.00           C
+HETATM   17  C16 LIG B   1      -1.332  -3.270  30.933  1.00  0.00           C
+HETATM   18  C17 LIG B   1       0.004  -0.034  37.989  1.00  0.00           C
+HETATM   19  C18 LIG B   1      -3.776  -3.318  30.090  1.00  0.00           C
+HETATM   20  C19 LIG B   1       2.905   0.654  38.839  1.00  0.00           C
+HETATM   21  C20 LIG B   1       0.128   2.084  36.570  1.00  0.00           C
+HETATM   22  C21 LIG B   1      -5.172  -4.582  31.846  1.00  0.00           C
+HETATM   23  C22 LIG B   1       3.767  -1.608  35.608  1.00  0.00           C
+HETATM   24  C23 LIG B   1       4.905  -0.865  38.536  1.00  0.00           C
+HETATM   25  C24 LIG B   1       1.865   0.118  36.090  1.00  0.00           C
+HETATM   26  C25 LIG B   1      -1.987  -0.813  31.003  1.00  0.00           C
+HETATM   27  C26 LIG B   1       1.218  -0.812  33.824  1.00  0.00           C
+HETATM   28  C27 LIG B   1      -2.410  -4.046  30.107  1.00  0.00           C
+HETATM   29  C28 LIG B   1       3.783  -0.115  37.815  1.00  0.00           C
+HETATM   30    O LIG B   1       1.201  -2.315  32.048  1.00  0.00           O
+HETATM   31  C29 LIG B   1      -5.522  -2.130  31.266  1.00  0.00           C
+HETATM   32   O1 LIG B   1      -6.710  -2.350  31.583  1.00  0.00           O
+HETATM   33   O2 LIG B   1      -5.224  -0.924  30.806  1.00  0.00           O
+HETATM   34   O3 LIG B   1      -4.593  -3.888  29.031  1.00  0.00           O
+HETATM   35  C30 LIG B   1      -5.018  -3.171  27.975  1.00  0.00           C
+HETATM   36  C31 LIG B   1      -6.007  -4.012  27.223  1.00  0.00           C
+HETATM   37   O4 LIG B   1      -4.645  -2.089  27.589  1.00  0.00           O
+CONECT    1    3
+CONECT    1    4
+CONECT    1   12
+CONECT    2   11
+CONECT    2   25
+CONECT    2   27
+CONECT    3   14
+CONECT    4   19
+CONECT    4   22
+CONECT    4   31
+CONECT    5   13
+CONECT    5   27
+CONECT    5   30
+CONECT    6   10
+CONECT    7   23
+CONECT    7   25
+CONECT    7   29
+CONECT    8   11
+CONECT    9   15
+CONECT    9   20
+CONECT   10   11
+CONECT   10   13
+CONECT   10   14
+CONECT   11   16
+CONECT   12   13
+CONECT   12   17
+CONECT   12   26
+CONECT   15   18
+CONECT   15   21
+CONECT   15   25
+CONECT   16   18
+CONECT   17   28
+CONECT   19   28
+CONECT   19   34
+CONECT   20   29
+CONECT   24   29
+CONECT   31   32
+CONECT   31   33
+CONECT   34   35
+CONECT   35   36
+CONECT   35   37
+END
