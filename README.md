@@ -42,6 +42,9 @@ full simulation trajectories are retained in the COARACI project archive.
 Authors: Fábio J. N. Ferreira, Tallita Marques Machado, and
 Fernanda Guilhon-Simplicio. Citation metadata are available in [CITATION.cff](CITATION.cff).
 
+Dataset identifier: [10.5281/zenodo.23565306](https://doi.org/10.5281/zenodo.23565306).
+Package version: `r22-1.0.2`.
+
 Original code: [MIT](LICENSE). Original data, figures, and documentation:
 [CC BY 4.0](DATA_LICENSE.md). See [third-party acknowledgments](THIRD_PARTY_NOTICES.md)
 for structural sources and software attribution.

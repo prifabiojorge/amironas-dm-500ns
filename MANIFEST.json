@@ -8,8 +8,8 @@
     "sha256": "391b0e2e0b8c4fff58eb08da7495f7cfb2a1e5f84f638702a62642ba24393523"
   },
   "CITATION.cff": {
-    "bytes": 553,
-    "sha256": "ff3884cd3e33b4c012920737a62ed3de9428de649b14267790b2cd7a507c3dbd"
+    "bytes": 584,
+    "sha256": "e3494ded0daec10b9387b560c1376abc975e93628ceade6b0b18f6c0c585f86e"
   },
   "DATA_LICENSE.md": {
     "bytes": 516,
@@ -20,8 +20,8 @@
     "sha256": "f5eee63fb76b6585d82d7c3e7e7c5136331316c3256e72cb6bdf587f234d20de"
   },
   "README.md": {
-    "bytes": 2272,
-    "sha256": "3860608a670164f7a132ace65ddbc92ea8f770c96590fcb3cf43104ea4fdfdb7"
+    "bytes": 2391,
+    "sha256": "e797214555918b4e6102ae47fb01e00cb79504c0530fb078933f6e8eb9a32e70"
   },
   "THIRD_PARTY_NOTICES.md": {
     "bytes": 1295,
