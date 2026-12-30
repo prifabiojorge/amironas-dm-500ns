@@ -1,0 +1,32 @@
+{
+  "python": "3.12.3",
+  "platform": "Linux-7.0.0-58-generic-x86_64-with-glibc2.39",
+  "packages": {
+    "numpy": "2.6.0",
+    "matplotlib": "3.11.2",
+    "Pillow": "13.0.0",
+    "reportlab": "5.2.0",
+    "pypdfium2": "5.16.1"
+  },
+  "font": "Liberation Sans fallback in the Linux test environment; Arial regular/bold expected for pixel-identical artwork on Windows",
+  "historical_R61_environment": {
+    "numpy": "2.0.1",
+    "matplotlib": "3.10.8",
+    "Pillow": "10.0.0",
+    "reportlab": "4.0.4",
+    "pypdfium2": "5.7.0"
+  },
+  "shared_water_render_environment_recorded": {
+    "python": "3.12",
+    "Pillow": "13.0.0",
+    "reportlab": "4.4.9",
+    "pypdfium2": "5.14.0",
+    "font": "Arial"
+  },
+  "baseline_environment_yml": {
+    "python": "3.9.23",
+    "numpy": "1.26.4",
+    "matplotlib": "3.9.4",
+    "pillow": "11.3.0"
+  }
+}

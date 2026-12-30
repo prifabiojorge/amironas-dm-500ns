@@ -1,0 +1,37 @@
+system_1,label_1,system_2,label_2,tanimoto_morgan_r2_2048
+2-beta_amirona,β-Amyrone,7-alpha-amirona-6ncf,α-Amyrone,0.672727
+1-alfa-amirina,α-Amyrin,3-beta-amirina,β-Amyrin,0.666667
+1-alfa-amirina,α-Amyrin,7-alpha-amirona-6ncf,α-Amyrone,0.660714
+2-beta_amirona,β-Amyrone,3-beta-amirina,β-Amyrin,0.648148
+1-alfa-amirina,α-Amyrin,6-af7-6ncf,AKBA (AF7),0.438356
+2-beta_amirona,β-Amyrone,8-101663382-6ncf,CID 101663382,0.4375
+6-af7-6ncf,AKBA (AF7),7-alpha-amirona-6ncf,α-Amyrone,0.432432
+1-alfa-amirina,α-Amyrin,2-beta_amirona,β-Amyrone,0.421875
+3-beta-amirina,β-Amyrin,7-alpha-amirona-6ncf,α-Amyrone,0.421875
+1-alfa-amirina,α-Amyrin,4-lupeol,Lupeol,0.384615
+7-alpha-amirona-6ncf,α-Amyrone,8-101663382-6ncf,CID 101663382,0.382353
+3-beta-amirina,β-Amyrin,4-lupeol,Lupeol,0.375
+2-beta_amirona,β-Amyrone,9-101685610-6ncf,CID 101685610,0.333333
+7-alpha-amirona-6ncf,α-Amyrone,9-101685610-6ncf,CID 101685610,0.304348
+3-beta-amirina,β-Amyrin,6-af7-6ncf,AKBA (AF7),0.2875
+2-beta_amirona,β-Amyrone,6-af7-6ncf,AKBA (AF7),0.283951
+8-101663382-6ncf,CID 101663382,9-101685610-6ncf,CID 101685610,0.267606
+3-beta-amirina,β-Amyrin,8-101663382-6ncf,CID 101663382,0.246575
+4-lupeol,Lupeol,5-6epicyclo-6ncf,EPIC,0.24359
+4-lupeol,Lupeol,7-alpha-amirona-6ncf,α-Amyrone,0.213333
+4-lupeol,Lupeol,6-af7-6ncf,AKBA (AF7),0.211765
+1-alfa-amirina,α-Amyrin,8-101663382-6ncf,CID 101663382,0.207792
+6-af7-6ncf,AKBA (AF7),8-101663382-6ncf,CID 101663382,0.204545
+2-beta_amirona,β-Amyrone,4-lupeol,Lupeol,0.202703
+3-beta-amirina,β-Amyrin,9-101685610-6ncf,CID 101685610,0.191781
+5-6epicyclo-6ncf,EPIC,9-101685610-6ncf,CID 101685610,0.185185
+5-6epicyclo-6ncf,EPIC,7-alpha-amirona-6ncf,α-Amyrone,0.176471
+1-alfa-amirina,α-Amyrin,9-101685610-6ncf,CID 101685610,0.171053
+2-beta_amirona,β-Amyrone,5-6epicyclo-6ncf,EPIC,0.166667
+5-6epicyclo-6ncf,EPIC,6-af7-6ncf,AKBA (AF7),0.166667
+5-6epicyclo-6ncf,EPIC,8-101663382-6ncf,CID 101663382,0.162791
+6-af7-6ncf,AKBA (AF7),9-101685610-6ncf,CID 101685610,0.159091
+4-lupeol,Lupeol,8-101663382-6ncf,CID 101663382,0.151899
+1-alfa-amirina,α-Amyrin,5-6epicyclo-6ncf,EPIC,0.151163
+4-lupeol,Lupeol,9-101685610-6ncf,CID 101685610,0.144737
+3-beta-amirina,β-Amyrin,5-6epicyclo-6ncf,EPIC,0.141176

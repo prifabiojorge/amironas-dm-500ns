@@ -1,0 +1,17 @@
+id,denominator,n,shared,pct
+1,all,5001,0,0.0
+1,hydrated_C3,4981,0,0.0
+1,Hbond_hydrated_C3,4179,0,0.0
+2,all,5001,0,0.0
+2,hydrated_C3,4903,0,0.0
+2,Hbond_hydrated_C3,3917,0,0.0
+3,all,5001,208,4.159168166366727
+3,hydrated_C3,4933,208,4.216501114940199
+3,Hbond_hydrated_C3,3862,208,5.385810460901087
+7,all,5001,0,0.0
+7,hydrated_C3,4927,0,0.0
+7,Hbond_hydrated_C3,3825,0,0.0
+1,geometric_opportunity_0p70nm,0,0,
+2,geometric_opportunity_0p70nm,0,0,
+3,geometric_opportunity_0p70nm,1663,208,12.507516536380036
+7,geometric_opportunity_0p70nm,4,0,0.0

@@ -1,0 +1,344 @@
+[
+  {
+    "system": "1-alfa-amirina",
+    "frames": 101,
+    "decomposition_scheme": 2,
+    "checks": {
+      "gb": {
+        "residues": 677,
+        "gas_vs_archived_max_abs": 0.0,
+        "polar_vs_archived_max_abs": 0.0,
+        "mean_nonpolar_shift_vs_archived": 0.0,
+        "component_sum_errors": {
+          "Internal": 0.00039603960392700616,
+          "van der Waals": 0.00010891089120690367,
+          "Electrostatic": 0.0008514851479555774,
+          "Polar Solvation": 9.900990102806873e-05
+        },
+        "nonpolar_sum": -5.594780102970297,
+        "nonpolar_global": -4.7904950495048055,
+        "nonpolar_resolved": false
+      },
+      "pb": {
+        "residues": 677,
+        "gas_vs_archived_max_abs": 0.0,
+        "polar_vs_archived_max_abs": 0.0,
+        "mean_nonpolar_shift_vs_archived": 0.0,
+        "component_sum_errors": {
+          "Internal": 0.00039603960392700616,
+          "van der Waals": 0.00010891089120690367,
+          "Electrostatic": 0.0008514851479555774,
+          "Polar Solvation": 0.0005544554455436668
+        },
+        "nonpolar_sum": 0.0,
+        "nonpolar_global": 23.907227722772287,
+        "nonpolar_resolved": false
+      }
+    },
+    "ranks": 4
+  },
+  {
+    "system": "2-beta_amirona",
+    "frames": 101,
+    "decomposition_scheme": 2,
+    "checks": {
+      "gb": {
+        "residues": 677,
+        "gas_vs_archived_max_abs": 0.0,
+        "polar_vs_archived_max_abs": 0.0,
+        "mean_nonpolar_shift_vs_archived": 0.0,
+        "component_sum_errors": {
+          "Internal": 9.900990096545654e-05,
+          "van der Waals": 0.0010891089110387497,
+          "Electrostatic": 0.0012178217817471193,
+          "Polar Solvation": 0.0003465346535502789
+        },
+        "nonpolar_sum": -5.164358186138612,
+        "nonpolar_global": -4.183069306930719,
+        "nonpolar_resolved": false
+      },
+      "pb": {
+        "residues": 677,
+        "gas_vs_archived_max_abs": 0.0,
+        "polar_vs_archived_max_abs": 0.0,
+        "mean_nonpolar_shift_vs_archived": 0.0,
+        "component_sum_errors": {
+          "Internal": 9.900990096545654e-05,
+          "van der Waals": 0.0010891089110387497,
+          "Electrostatic": 0.0012178217817471193,
+          "Polar Solvation": 0.0015841584158131639
+        },
+        "nonpolar_sum": 0.0,
+        "nonpolar_global": 21.99534653465351,
+        "nonpolar_resolved": false
+      }
+    },
+    "ranks": 4
+  },
+  {
+    "system": "3-beta-amirina",
+    "frames": 101,
+    "decomposition_scheme": 2,
+    "checks": {
+      "gb": {
+        "residues": 677,
+        "gas_vs_archived_max_abs": 0.0,
+        "polar_vs_archived_max_abs": 0.0,
+        "mean_nonpolar_shift_vs_archived": 0.0,
+        "component_sum_errors": {
+          "Internal": 0.0006930693069290954,
+          "van der Waals": 0.001376237623979648,
+          "Electrostatic": 0.001049504950224378,
+          "Polar Solvation": 0.0011584158416830803
+        },
+        "nonpolar_sum": -5.813249489108912,
+        "nonpolar_global": -4.839009900990006,
+        "nonpolar_resolved": false
+      },
+      "pb": {
+        "residues": 677,
+        "gas_vs_archived_max_abs": 0.0,
+        "polar_vs_archived_max_abs": 0.0,
+        "mean_nonpolar_shift_vs_archived": 0.0,
+        "component_sum_errors": {
+          "Internal": 0.0006930693069290954,
+          "van der Waals": 0.001376237623979648,
+          "Electrostatic": 0.001049504950224378,
+          "Polar Solvation": 0.0025544554454839385
+        },
+        "nonpolar_sum": 0.0,
+        "nonpolar_global": 26.049207920792025,
+        "nonpolar_resolved": false
+      }
+    },
+    "ranks": 4
+  },
+  {
+    "system": "4-lupeol",
+    "frames": 101,
+    "decomposition_scheme": 2,
+    "checks": {
+      "gb": {
+        "residues": 677,
+        "gas_vs_archived_max_abs": 0.0,
+        "polar_vs_archived_max_abs": 0.0,
+        "mean_nonpolar_shift_vs_archived": 0.0,
+        "component_sum_errors": {
+          "Internal": 0.0013861386137753175,
+          "van der Waals": 0.00010891089092268658,
+          "Electrostatic": 0.0004752475243923193,
+          "Polar Solvation": 0.0007029702969703067
+        },
+        "nonpolar_sum": -5.676619580198019,
+        "nonpolar_global": -4.788910891089266,
+        "nonpolar_resolved": false
+      },
+      "pb": {
+        "residues": 677,
+        "gas_vs_archived_max_abs": 0.0,
+        "polar_vs_archived_max_abs": 0.0,
+        "mean_nonpolar_shift_vs_archived": 0.0,
+        "component_sum_errors": {
+          "Internal": 0.0013861386137753175,
+          "van der Waals": 0.00010891089092268658,
+          "Electrostatic": 0.0004752475243923193,
+          "Polar Solvation": 0.0008415841584294981
+        },
+        "nonpolar_sum": 0.0,
+        "nonpolar_global": 23.914752475247507,
+        "nonpolar_resolved": false
+      }
+    },
+    "ranks": 4
+  },
+  {
+    "system": "5-6epicyclo-6ncf",
+    "frames": 101,
+    "decomposition_scheme": 2,
+    "checks": {
+      "gb": {
+        "residues": 677,
+        "gas_vs_archived_max_abs": 0.0,
+        "polar_vs_archived_max_abs": 0.0,
+        "mean_nonpolar_shift_vs_archived": 0.0,
+        "component_sum_errors": {
+          "Internal": 1.6884183820041984e-15,
+          "van der Waals": 0.0007821782180172931,
+          "Electrostatic": 0.002762376237365416,
+          "Polar Solvation": 0.0024851485148413843
+        },
+        "nonpolar_sum": -5.5392551287128695,
+        "nonpolar_global": -4.470594059405818,
+        "nonpolar_resolved": false
+      },
+      "pb": {
+        "residues": 677,
+        "gas_vs_archived_max_abs": 0.0,
+        "polar_vs_archived_max_abs": 0.0,
+        "mean_nonpolar_shift_vs_archived": 0.0,
+        "component_sum_errors": {
+          "Internal": 1.6884183820041984e-15,
+          "van der Waals": 0.0007821782180172931,
+          "Electrostatic": 0.002762376237365416,
+          "Polar Solvation": 0.00036633663355978285
+        },
+        "nonpolar_sum": 0.0,
+        "nonpolar_global": 23.046831683168204,
+        "nonpolar_resolved": false
+      }
+    },
+    "ranks": 4
+  },
+  {
+    "system": "6-af7-6ncf",
+    "frames": 101,
+    "decomposition_scheme": 2,
+    "checks": {
+      "gb": {
+        "residues": 677,
+        "gas_vs_archived_max_abs": 0.0,
+        "polar_vs_archived_max_abs": 0.0,
+        "mean_nonpolar_shift_vs_archived": 0.0,
+        "component_sum_errors": {
+          "Internal": 0.0004950495049252637,
+          "van der Waals": 0.0004257425740661347,
+          "Electrostatic": 3.960396022151258e-05,
+          "Polar Solvation": 0.002118811881111071
+        },
+        "nonpolar_sum": -5.9137555009900975,
+        "nonpolar_global": -5.018217821782229,
+        "nonpolar_resolved": false
+      },
+      "pb": {
+        "residues": 677,
+        "gas_vs_archived_max_abs": 0.0,
+        "polar_vs_archived_max_abs": 0.0,
+        "mean_nonpolar_shift_vs_archived": 0.0,
+        "component_sum_errors": {
+          "Internal": 0.0004950495049252637,
+          "van der Waals": 0.0004257425740661347,
+          "Electrostatic": 3.960396022151258e-05,
+          "Polar Solvation": 0.00021782178220064452
+        },
+        "nonpolar_sum": 0.0,
+        "nonpolar_global": 24.483366336633644,
+        "nonpolar_resolved": false
+      }
+    },
+    "ranks": 4
+  },
+  {
+    "system": "7-alpha-amirona-6ncf",
+    "frames": 101,
+    "decomposition_scheme": 2,
+    "checks": {
+      "gb": {
+        "residues": 677,
+        "gas_vs_archived_max_abs": 0.0,
+        "polar_vs_archived_max_abs": 0.0,
+        "mean_nonpolar_shift_vs_archived": 0.0,
+        "component_sum_errors": {
+          "Internal": 0.0013861386139605335,
+          "van der Waals": 0.0001881188121117816,
+          "Electrostatic": 0.002970297029846969,
+          "Polar Solvation": 0.0004059405939962346
+        },
+        "nonpolar_sum": -5.639197116831683,
+        "nonpolar_global": -4.643168316831764,
+        "nonpolar_resolved": false
+      },
+      "pb": {
+        "residues": 677,
+        "gas_vs_archived_max_abs": 0.0,
+        "polar_vs_archived_max_abs": 0.0,
+        "mean_nonpolar_shift_vs_archived": 0.0,
+        "component_sum_errors": {
+          "Internal": 0.0013861386139605335,
+          "van der Waals": 0.0001881188121117816,
+          "Electrostatic": 0.002970297029846969,
+          "Polar Solvation": 0.0008712871286284951
+        },
+        "nonpolar_sum": 0.0,
+        "nonpolar_global": 23.240792079208013,
+        "nonpolar_resolved": false
+      }
+    },
+    "ranks": 4
+  },
+  {
+    "system": "8-101663382-6ncf",
+    "frames": 101,
+    "decomposition_scheme": 2,
+    "checks": {
+      "gb": {
+        "residues": 677,
+        "gas_vs_archived_max_abs": 0.0,
+        "polar_vs_archived_max_abs": 0.0,
+        "mean_nonpolar_shift_vs_archived": 0.0,
+        "component_sum_errors": {
+          "Internal": 0.0002970297029855744,
+          "van der Waals": 0.0006732673269311817,
+          "Electrostatic": 9.900989373479163e-06,
+          "Polar Solvation": 0.0010693069306526581
+        },
+        "nonpolar_sum": -4.94407055049505,
+        "nonpolar_global": -3.9613861386140474,
+        "nonpolar_resolved": false
+      },
+      "pb": {
+        "residues": 677,
+        "gas_vs_archived_max_abs": 0.0,
+        "polar_vs_archived_max_abs": 0.0,
+        "mean_nonpolar_shift_vs_archived": 0.0,
+        "component_sum_errors": {
+          "Internal": 0.0002970297029855744,
+          "van der Waals": 0.0006732673269311817,
+          "Electrostatic": 9.900989373479163e-06,
+          "Polar Solvation": 9.900990109024121e-05
+        },
+        "nonpolar_sum": 0.0,
+        "nonpolar_global": 20.717326732673136,
+        "nonpolar_resolved": false
+      }
+    },
+    "ranks": 4
+  },
+  {
+    "system": "9-101685610-6ncf",
+    "frames": 101,
+    "decomposition_scheme": 2,
+    "checks": {
+      "gb": {
+        "residues": 677,
+        "gas_vs_archived_max_abs": 0.0,
+        "polar_vs_archived_max_abs": 0.0,
+        "mean_nonpolar_shift_vs_archived": 0.0,
+        "component_sum_errors": {
+          "Internal": 0.00019801980192829253,
+          "van der Waals": 0.0005346534651096135,
+          "Electrostatic": 0.0007425742566862792,
+          "Polar Solvation": 2.9702970234524173e-05
+        },
+        "nonpolar_sum": -5.411629853465346,
+        "nonpolar_global": -4.423762376237531,
+        "nonpolar_resolved": false
+      },
+      "pb": {
+        "residues": 677,
+        "gas_vs_archived_max_abs": 0.0,
+        "polar_vs_archived_max_abs": 0.0,
+        "mean_nonpolar_shift_vs_archived": 0.0,
+        "component_sum_errors": {
+          "Internal": 0.00019801980192829253,
+          "van der Waals": 0.0005346534651096135,
+          "Electrostatic": 0.0007425742566862792,
+          "Polar Solvation": 0.0003465346534845537
+        },
+        "nonpolar_sum": 0.0,
+        "nonpolar_global": 23.661089108910897,
+        "nonpolar_resolved": false
+      }
+    },
+    "ranks": 4
+  }
+]

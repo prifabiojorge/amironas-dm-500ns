@@ -1,0 +1,112 @@
+[
+  {
+    "current": "Figure_01.png",
+    "baseline": "Figure_9_protein_site",
+    "sha256": "12c994bb6de316fa25dbe5c16584dc988b41c8404198fc107c3dfc6fdd4353bb"
+  },
+  {
+    "current": "Figure_02.png",
+    "baseline": "Figure_S2_ligands_2D",
+    "sha256": "101f79e9cb32dc93d2a76a2571f42a77464a085544e46ec55d6d8ccf6a090280"
+  },
+  {
+    "current": "Figure_03.png",
+    "baseline": null,
+    "sha256": "c7537f7727853906ee02c907ffb6f927bac726242d2aab721cb9170f4f85d1de"
+  },
+  {
+    "current": "Figure_04.png",
+    "baseline": null,
+    "sha256": "4864e8115cd58ff91bccf353c55a356ed87ed8f6920f5fc5b7697d8f31c044b7"
+  },
+  {
+    "current": "Figure_05.png",
+    "baseline": "Figure_1_energies",
+    "sha256": "fea7fdc0a8957a60cbf08a2c0f2369af54af0e9d032f99f29a70ceca1c65ad2c"
+  },
+  {
+    "current": "Figure_06.png",
+    "baseline": null,
+    "sha256": "3c8c497da35fa62271df1091d7c6de4ba17ccc1400fbb3318fd125ff84d8f9e5"
+  },
+  {
+    "current": "Figure_07.png",
+    "baseline": null,
+    "sha256": "bfd0615d037e04ef9de0ab2c0a4108405cdc6035946e1ce9a7475a958ce02f92"
+  },
+  {
+    "current": "Figure_S1.png",
+    "baseline": "Figure_S1_blocks",
+    "sha256": "34a7205cd0ab9bfec81607f43317c7e44ea55f18e55ef0169910f34e5625a038"
+  },
+  {
+    "current": "Figure_S10.png",
+    "baseline": "Figure_6_contacts",
+    "sha256": "1bab29129ac8a7d1a6fcc5681df92510701f9738106ff0ff6a9f667040852e2b"
+  },
+  {
+    "current": "Figure_S11.png",
+    "baseline": "Figure_7_geometry_hbonds",
+    "sha256": "964ae5a12609ecbeef2456297a44e7ac5845e7aedf2deb1b454b0f54247e55a1"
+  },
+  {
+    "current": "Figure_S12.png",
+    "baseline": "Figure_8_energy_balance",
+    "sha256": "dbbf187db8529451fd42c9f3756e64316d9f966255805731036453a7a2040974"
+  },
+  {
+    "current": "Figure_S13.png",
+    "baseline": "Figure_4_joint_PCA",
+    "sha256": "2ff0a5d11e58c50fc5e25a2d5bfb10126fe65f1d20e39d3ebfb5e99a3cd7bfb4"
+  },
+  {
+    "current": "Figure_S14.png",
+    "baseline": "Figure_3_clusters",
+    "sha256": "fda33e29294aac70177725d95c26df2457f261f5b7d233f5e9de94a3589a43b5"
+  },
+  {
+    "current": "Figure_S15.png",
+    "baseline": "Figure_11_residue_decomposition",
+    "sha256": "f0147d2e3b1f109cbe7684e349e1a76447aed9baab5762f3f5fa3ff9d7383357"
+  },
+  {
+    "current": "Figure_S2.png",
+    "baseline": null,
+    "sha256": "aacb90edadb32c723e09bbf2999c7470ea1b3dbd2ea6278d49ac2276828ed2b8"
+  },
+  {
+    "current": "Figure_S3.png",
+    "baseline": "Figure_S3_RMSF",
+    "sha256": "fa1026d5ecc71ab9710519bc0e9c5ff921455c6bc30b72b92be48d8a8de53152"
+  },
+  {
+    "current": "Figure_S4.png",
+    "baseline": "Figure_S4_Rg",
+    "sha256": "3d9b26f6194db71dd6e8793f6ebd49da2f837d06f536329fa1948ca5cd87ace4"
+  },
+  {
+    "current": "Figure_S5.png",
+    "baseline": "Figure_S5_SASA",
+    "sha256": "0215e2092f31d4b93873a1e9519ce59434ffc015b7e7486cc23391adeeb2558d"
+  },
+  {
+    "current": "Figure_S6.png",
+    "baseline": "Figure_S6_energy_components",
+    "sha256": "7866e87e5e1e3509e35fda98d96682e45bfff0e11920a2a5d221d5c1e50ba559"
+  },
+  {
+    "current": "Figure_S7.png",
+    "baseline": "Figure_5_chemical_space",
+    "sha256": "66080e5d5c6654b4078bf421ab90c124b2013ae67aef262ef6960ec8d551902d"
+  },
+  {
+    "current": "Figure_S8.png",
+    "baseline": "Figure_2_structure",
+    "sha256": "46c3b3ba01c83576015a199a312c6042d58526a6a28cc78b6e34992f9795e0e1"
+  },
+  {
+    "current": "Figure_S9.png",
+    "baseline": "Figure_10_structural_profiles",
+    "sha256": "a60650466b5305a9954f0c561a6a6148bc3c42578341fbc57dc2a2002e8b6adb"
+  }
+]

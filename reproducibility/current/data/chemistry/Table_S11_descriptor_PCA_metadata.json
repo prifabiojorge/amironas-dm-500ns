@@ -1,0 +1,32 @@
+{
+  "standardization": "population z-score",
+  "input_columns": [
+    "molecular_weight",
+    "clogp",
+    "tpsa_A2",
+    "hbd",
+    "hba",
+    "rotatable_bonds",
+    "rings",
+    "fraction_csp3"
+  ],
+  "retained_nonconstant_columns": [
+    "molecular_weight",
+    "clogp",
+    "tpsa_A2",
+    "hbd",
+    "hba",
+    "rotatable_bonds",
+    "fraction_csp3"
+  ],
+  "explained_variance_ratio": [
+    0.64270771,
+    0.20177751,
+    0.13189317,
+    0.02205588,
+    0.00156572,
+    0.0,
+    0.0
+  ],
+  "interpretation": "Descriptive projection of nine molecules; not a fitted activity model."
+}

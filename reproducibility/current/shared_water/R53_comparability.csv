@@ -1,0 +1,10 @@
+id,ligand,group,source,any_pair_frames,asp_tyr_frames,rank_descriptive,n_distinct_pairs
+1,alpha-amyrin,C3_hydroxyl,archived_nominal_Hbond_geometry,1,0,NA,1
+2,beta-amyrone,C3_carbonyl,archived_nominal_Hbond_geometry,4,0,NA,4
+3,beta-amyrin,C3_hydroxyl,archived_nominal_Hbond_geometry,468,208,1,19
+4,lupeol,not_comparable_C3_single_OH_or_ketone,not_analyzed,NA,NA,NA,NA
+5,EPIC,not_comparable_C3_single_OH_or_ketone,not_analyzed,NA,NA,NA,NA
+6,AF7,not_comparable_C3_single_OH_or_ketone,not_analyzed,NA,NA,NA,NA
+7,alpha-amyrone,C3_carbonyl,archived_nominal_Hbond_geometry,136,0,NA,13
+8,CID101663382,not_comparable_C3_single_OH_or_ketone,not_analyzed,NA,NA,NA,NA
+9,CID101685610,not_comparable_C3_single_OH_or_ketone,not_analyzed,NA,NA,NA,NA

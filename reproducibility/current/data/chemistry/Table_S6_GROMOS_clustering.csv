@@ -1,0 +1,28 @@
+system,ligand,cutoff_nm,clusters,dominant_fraction,dominant_cluster
+1-alfa-amirina,α-Amyrin,0.15,5,0.9221556886227544,1
+1-alfa-amirina,α-Amyrin,0.2,1,1.0,1
+1-alfa-amirina,α-Amyrin,0.25,1,1.0,1
+2-beta_amirona,β-Amyrone,0.15,13,0.497005988023952,1
+2-beta_amirona,β-Amyrone,0.2,3,0.9780439121756488,1
+2-beta_amirona,β-Amyrone,0.25,1,1.0,1
+3-beta-amirina,β-Amyrin,0.15,8,0.8163672654690619,1
+3-beta-amirina,β-Amyrin,0.2,1,1.0,1
+3-beta-amirina,β-Amyrin,0.25,1,1.0,1
+4-lupeol,Lupeol,0.15,6,0.7345309381237525,1
+4-lupeol,Lupeol,0.2,1,1.0,1
+4-lupeol,Lupeol,0.25,1,1.0,1
+5-6epicyclo-6ncf,EPIC,0.15,6,0.656686626746507,1
+5-6epicyclo-6ncf,EPIC,0.2,1,1.0,1
+5-6epicyclo-6ncf,EPIC,0.25,1,1.0,1
+6-af7-6ncf,AKBA (AF7),0.15,15,0.4850299401197604,1
+6-af7-6ncf,AKBA (AF7),0.2,5,0.874251497005988,1
+6-af7-6ncf,AKBA (AF7),0.25,2,0.994011976047904,1
+7-alpha-amirona-6ncf,α-Amyrone,0.15,5,0.8602794411177644,1
+7-alpha-amirona-6ncf,α-Amyrone,0.2,2,0.998003992015968,1
+7-alpha-amirona-6ncf,α-Amyrone,0.25,1,1.0,1
+8-101663382-6ncf,CID 101663382,0.15,7,0.8602794411177644,1
+8-101663382-6ncf,CID 101663382,0.2,2,0.998003992015968,1
+8-101663382-6ncf,CID 101663382,0.25,1,1.0,1
+9-101685610-6ncf,CID 101685610,0.15,6,0.9041916167664672,1
+9-101685610-6ncf,CID 101685610,0.2,1,1.0,1
+9-101685610-6ncf,CID 101685610,0.25,1,1.0,1

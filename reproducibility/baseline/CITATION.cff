@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite this dataset and analysis code when using these materials."
+type: dataset
+title: "Nine triterpenoids at a modeled 5-lipoxygenase pocket: 500 ns derived data and reproducible figures"
+version: "r22-1.0.2"
+doi: "10.5281/zenodo.23565306"
+url: "https://github.com/prifabiojorge/amironas-dm-500ns"
+date-released: "2026-10-22"
+authors:
+  - family-names: Ferreira
+    given-names: "Fábio J. N."
+  - family-names: Machado
+    given-names: "Tallita Marques"
+  - family-names: Guilhon-Simplicio
+    given-names: Fernanda
+license:
+  - MIT
+  - CC-BY-4.0
